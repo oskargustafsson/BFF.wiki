@@ -14,7 +14,6 @@
 * UTs for listenTo(anArray, ...)
 
 ##### View
-* Delegated events 'mouseenter' and 'mouseleave' does not work
 * FTs
 
 ##### Patch DOM
