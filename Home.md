@@ -7,9 +7,6 @@
 * UTs for all functions
 * UT: Props that depend on 'length' should trigger own change events when length changes
 
-##### Record
-* How to destroy Records? Will they be garbage collected in their current state?
-
 ##### Event emitter
 * UTs for emitArgsAsArray()
 
