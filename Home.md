@@ -1,8 +1,5 @@
 ## TODO before 1.0
 
-##### General
-* IE9 support
-
 ##### List
 * UTs for all functions
 * UT: Props that depend on 'length' should trigger own change events when length changes
@@ -17,7 +14,6 @@
 * FTs
 
 ##### Patch DOM
-* Option: idAttributes: [], a list of node attributes used to differentiate a list of otherwise indistinguishable nodes
 * FTs
 
 ##### Extend
